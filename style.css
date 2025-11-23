@@ -1,0 +1,74 @@
+:root {
+  --custom: #FF7F50; /* coral / orange-ish */
+  --custom-light: #FFF5EE; /* light cream / peach */
+  --text-dark: #333333;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--text-dark);
+}
+
+.navbar-brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.7rem;
+}
+
+.btn-custom {
+  background-color: var(--custom);
+  color: white;
+}
+
+.btn-outline-custom {
+  border-color: var(--custom);
+  color: var(--custom);
+}
+
+.btn-outline-custom:hover {
+  background-color: var(--custom);
+  color: white;
+}
+
+.text-custom {
+  color: var(--custom);
+}
+
+.hero-section {
+  height: 70vh;
+  background: url('https://images.unsplash.com/photo-1565294124520-33d1c97f009f?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+  position: relative;
+}
+
+.hero-section .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 2;
+  padding-top: 100px;
+}
+
+.img-height {
+  height: 220px;
+  object-fit: cover;
+}
+
+.bg-custom-light {
+  background-color: var(--custom-light);
+}
+
+.feature-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+footer {
+  background-color: var(--text-dark);
+}
